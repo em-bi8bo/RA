@@ -1,0 +1,4 @@
+Hello ESP32-S3 file transfer test.
+这是一个用来验证 PC->ESP 可靠传输的测试文件。
+1234567890 abcdefghijklmnopqrstuvwxyz
+如果ESP端CRC校验通过, 说明每个字节都完整传到了。
