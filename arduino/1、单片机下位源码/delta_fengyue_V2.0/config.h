@@ -64,7 +64,7 @@
 #define FAN_DELAY 120 // FAN ON IN SECONDS
 
 //示教速度
-#define PS2SPEED    60    // Lower command speed to reduce motor noise
+#define PS2SPEED    120   //120    200    300
 //手柄jog步长(mm): 轻按细调, 重按快移. 标定对点用细调. 原固定7mm, 现改小
 #define JOG_FINE_MM   1   // 轻按/普通按 每次移动量
 #define JOG_COARSE_MM 5   // 重按(方向键按到底) 每次移动量
@@ -89,7 +89,7 @@
 #define PRINT_REPLY_MSG "ok" // MSG SENT FOR USER'S POST PROCESSING WITH OTHER SOFTWARE
 
 //SPEED PROFILE SETTING
-#define SPEED_PROFILE 2 // Cosine acceleration/deceleration for smoother motion
+#define SPEED_PROFILE 1 // OPTIONS BELOW
 //0: FLAT SPEED CURVE (CONSTANT SPEED PER MOVEMENT, SUITABLE FOR REALTIME CONTROL SOFTWARE)
 //1: ARCTAN APPROX (SLIGHT BELL CURVE ACCELERATION & DECELERATION)
 //2: COSIN APPROX (TOTAL BELL CURVE ACCEL FROM 0 & DECEL FROM 0, SUITABLE FOR PRESET COMMAND MOVEMENTS)

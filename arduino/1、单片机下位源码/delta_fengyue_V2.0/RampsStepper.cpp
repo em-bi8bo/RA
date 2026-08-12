@@ -69,18 +69,18 @@ void RampsStepper::update() {
   while (stepperStepTargetPosition < stepperStepPosition) {
     digitalWrite(dirPin, !inverse);
     digitalWrite(stepPin, HIGH);
-    delayMicroseconds(100);
+    delayMicroseconds(30);
     digitalWrite(stepPin, LOW);
-    delayMicroseconds(100);
+    delayMicroseconds(30);
     stepperStepPosition--;
   }
   
   while (stepperStepTargetPosition > stepperStepPosition) {
     digitalWrite(dirPin, inverse);
     digitalWrite(stepPin, HIGH);
-    delayMicroseconds(100);
+    delayMicroseconds(30);
     digitalWrite(stepPin, LOW);
-    delayMicroseconds(100);
+    delayMicroseconds(30);
     stepperStepPosition++;
   }
 }

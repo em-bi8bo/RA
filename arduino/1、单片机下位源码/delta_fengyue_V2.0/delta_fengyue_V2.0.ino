@@ -276,7 +276,7 @@ void ps2CommandProcess() {
       int step = (iRet == 15) ? JOG_COARSE_MM : JOG_FINE_MM;  // 重按快移, 轻按细调
       command.processMessage("G91");
       queue.push(command.getCmd());
-      command.processMessage("G0 Y" + String(step) + " F20");
+      command.processMessage("G0 Y" + String(step) + " F40");
       queue.push(command.getCmd());
       command.processMessage("G90");
       queue.push(command.getCmd());
@@ -286,7 +286,7 @@ void ps2CommandProcess() {
       int step = (iRet == -15) ? JOG_COARSE_MM : JOG_FINE_MM;
       command.processMessage("G91");
       queue.push(command.getCmd());
-      command.processMessage("G0 Y-" + String(step) + " F20");
+      command.processMessage("G0 Y-" + String(step) + " F40");
       queue.push(command.getCmd());
       command.processMessage("G90");
       queue.push(command.getCmd());
